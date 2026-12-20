@@ -1,0 +1,17 @@
+{
+  "data_path": "outputs/swissprot_subset_for_finetuning.csv",
+  "hpa_path": "hpa_testset.csv",
+  "output_dir": "outputs/esm8m_frozen",
+  "model_name": "facebook/esm2_t6_8M_UR50D",
+  "mode": "frozen",
+  "num_unfrozen_layers": 0,
+  "max_length": 256,
+  "batch_size": 8,
+  "epochs": 2,
+  "learning_rate": null,
+  "seed": 20261213,
+  "device": "cpu",
+  "train_size": 5224,
+  "val_size": 4719,
+  "test_size": 1717
+}
