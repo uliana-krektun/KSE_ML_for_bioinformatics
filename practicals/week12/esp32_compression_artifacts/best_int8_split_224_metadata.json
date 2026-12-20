@@ -1,0 +1,66 @@
+{
+  "source_checkpoint": "../week7/detection/hometask_cvat/runs/round2_cvat_all/weights/best.pt",
+  "calibration_images": 4,
+  "imgsz": 224,
+  "conversion": "int8",
+  "output_layout": "split_boxes_scores",
+  "score_output_scale_factor": 255.0,
+  "nms_in_model": false,
+  "classes": {
+    "0": "colony"
+  },
+  "tflite_path": "/home/uliana/Desktop/ML_bioinforrmatics/KSE_ML_for_bioinformatics/practicals/week12/esp32_compression_artifacts/best_int8_split_224.tflite",
+  "tflite_size_bytes": 2910080,
+  "header_path": "/home/uliana/Desktop/ML_bioinforrmatics/KSE_ML_for_bioinformatics/practicals/week12/esp32_compression_artifacts/best_int8_split_224_model.h",
+  "header_size_bytes": 18188196,
+  "tensor_report": {
+    "input_shapes": [
+      [
+        1,
+        224,
+        224,
+        3
+      ]
+    ],
+    "output_shapes": [
+      [
+        1,
+        4,
+        1029
+      ],
+      [
+        1,
+        1,
+        1029
+      ]
+    ],
+    "input_types": [
+      "<class 'numpy.int8'>"
+    ],
+    "output_types": [
+      "<class 'numpy.int8'>"
+    ],
+    "input_quantization": [
+      {
+        "scale": 0.003921568859368563,
+        "zero_point": -128
+      }
+    ],
+    "output_quantization": [
+      {
+        "scale": 0.9844970703125,
+        "zero_point": -122
+      },
+      {
+        "scale": 0.806495726108551,
+        "zero_point": -128
+      }
+    ],
+    "output_count": 2,
+    "all_tensor_types": {
+      "<class 'numpy.int8'>": 446,
+      "<class 'numpy.int32'>": 121
+    },
+    "input_output_are_int8": true
+  }
+}
