@@ -1,0 +1,5 @@
+path: /home/uliana/Desktop/ML_bioinforrmatics/KSE_ML_for_bioinformatics/practicals/week7/detection/hometask_cvat/yolo_rounds/round2_cvat_all
+train: images/train
+val: images/val
+names:
+  0: colony

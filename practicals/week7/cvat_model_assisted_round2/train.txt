@@ -1,0 +1,10 @@
+obj_train_data/WIN_20240318_11_44_54_Pro.jpg
+obj_train_data/Plate 4, light.jpg
+obj_train_data/WIN_20240422_11_56_33_Pro.jpg
+obj_train_data/WIN_20240422_12_06_15_Pro.jpg
+obj_train_data/WIN_20240422_12_10_56_Pro.jpg
+obj_train_data/WIN_20240422_12_22_31_Pro.jpg
+obj_train_data/Legionella 3 Raw Pic.png
+obj_train_data/WIN_20240419_11_05_19_Pro.jpg
+obj_train_data/mixed yeast 1d.jpg
+obj_train_data/WIN_20240419_10_32_17_Pro.jpg

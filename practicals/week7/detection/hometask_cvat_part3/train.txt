@@ -1,0 +1,10 @@
+data/obj_train_data/frame_106.png
+data/obj_train_data/frame_112.png
+data/obj_train_data/frame_120.png
+data/obj_train_data/frame_180.png
+data/obj_train_data/frame_276.png
+data/obj_train_data/frame_278.png
+data/obj_train_data/frame_301.png
+data/obj_train_data/frame_320.png
+data/obj_train_data/frame_94.png
+data/obj_train_data/frame_97.png

@@ -1,0 +1,10 @@
+data/obj_Train_data/41 open.jpg
+data/obj_Train_data/42 open.jpg
+data/obj_Train_data/702.jpg
+data/obj_Train_data/707.jpg
+data/obj_Train_data/776.jpg
+data/obj_Train_data/E c 1 RAW.png
+data/obj_Train_data/E c 2 RAW.png
+data/obj_Train_data/frame_74.png
+data/obj_Train_data/frame_80.png
+data/obj_Train_data/frame_92.png
